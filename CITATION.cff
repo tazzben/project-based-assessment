@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the accompanying article."
+type: software
+title: "ProjectAssessment"
+abstract: "A Python package for estimating student ability and rubric-row difficulty from rubric-based assessment data."
+authors:
+  - family-names: "Smith"
+    given-names: "Ben"
+    email: "bosmith@unomaha.edu"
+repository-code: "https://github.com/tazzben/project-based-assessment"
+url: "https://github.com/tazzben/project-based-assessment"
+license: "MIT"
+version: "0.3.9"
+keywords:
+  - "Assessment"
+  - "Projects"
+  - "Statistics"
+  - "Education"
+  - "Bootstrap"
+preferred-citation:
+  type: article
+  title: "Assessing proxies of knowledge and difficulty with rubric-based instruments"
+  authors:
+    - family-names: "Smith"
+      given-names: "Ben O."
+      orcid: "https://orcid.org/0000-0003-1286-0852"
+    - family-names: "Wooten"
+      given-names: "Jadrian J."
+      orcid: "https://orcid.org/0000-0002-7838-9349"
+  journal: "Southern Economic Journal"
+  year: 2023
+  month: 9
+  volume: 90
+  issue: 2
+  start: 510
+  end: 534
+  doi: "10.1002/soej.12658"
+  url: "https://onlinelibrary.wiley.com/doi/10.1002/soej.12658"
